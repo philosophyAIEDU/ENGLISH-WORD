@@ -1,0 +1,5 @@
+{
+  "name": "Word Weaver",
+  "description": "A dynamic English words learning game using Gemini to generate words and clues, and Imagen to create accompanying images. Players guess the word from a scrambled version and an image hint.",
+  "requestFramePermissions": []
+}
